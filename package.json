@@ -1,0 +1,22 @@
+{
+  "name": "credit-card-analytics-api",
+  "version": "1.0.0",
+  "description": "Simple Node.js/Express API for credit card spend analytics and sorting random numbers.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^4.21.2",
+    "pg": "^8.18.0",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
